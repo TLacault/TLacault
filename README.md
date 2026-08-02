@@ -20,11 +20,14 @@
 <!-- [![Website](https://img.shields.io/badge/WEBSITE-0078D4.svg?style=for-the-badge&logo=microsoftonedrive&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://timlacault.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.linkedin.com/in/tim-lacault/?locale=en_US) [![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=mail.ru&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](mailto:contact@timlacault.dev?) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault) -->
 
 
-## About Me 👨🏻‍💻
+## Hey I'm Tim 👋
 <picture> <img align="right" src="https://github.com/TLacault/TLacault/blob/main/img/working.gif?raw=true" width = 200px></picture>
 
-I'm a passionate **Computer Science student** with a solid 4-year programming background and completion of a **[5-month development internship](https://github.com/TLacault/dev_internship)**.
-I love turning complex problems into elegant solutions and I continuously engage in various projects to enhance my skills and expand my knowledge in software development.
+I'm a passionate **Computer Science student** with a solid 7-year programming background.
+Been doing Web Freelance for 3 years, deliverd +10 projects.
+I'm also interested in contributing to open-source :)
+
+I love to create beautiful and overkilled tools to solve really niche problems.
 
 <!-- * **Object-Oriented Programming** [C++, Java, Python]<br>
 class & object, inheritance, polymorphism, encapsulation, constructor & destructor, overload & override, acces modifiers, interface, abstract class
@@ -37,7 +40,7 @@ sort & search, tree traversals (depth, breadth), string match, compression (Huff
 * **Network Programming** [Python]<br>
 TCP-IP ([multi-client IRC chat](https://github.com/TLacault/IRC-Cord)), MQTT (internship) -->
 
-Checkout my **[Portfolio](https://timlacault.dev/)** to see some **projects** I've worked on.<br>
+Checkout my **[Portfolio](https://timlacault.dev/)** to see some **projects** I've worked on and learn about my freelance business.<br>
 You can also find my **studies** and **work experience** on **[LinkedIn](https://www.linkedin.com/in/tim-lacault/?locale=en_US)**.
 
 ## Technologies & Tools 🔮
