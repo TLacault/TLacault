@@ -45,7 +45,7 @@ I care about the craft: websites with motion, depth and shaders, built to produc
       <a href="https://github.com/TLacault/vitre"><img src="img/card-vitre.webp" alt="Vitre"></a>
       <p>A new tab made of frosted glass, over ASCII animals, your own pictures or a living gradient. No feed, no account. Chrome, Brave, Firefox.</p>
       <p><code>React</code> <code>TypeScript</code> <code>WebGL</code> <code>Manifest V3</code></p>
-      <a href="https://github.com/TLacault/vitre">Code</a>
+      <a href="https://chromewebstore.google.com/detail/vitre-%E2%80%93-glass-new-tab/kmocppenndjofdjbcpbolgnaifheopda">Chrome</a> · <a href="https://addons.mozilla.org/firefox/addon/vitre-glass-new-tab/">Firefox</a> · <a href="https://github.com/TLacault/vitre">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://timlacault.dev"><img src="img/card-timlacault-dev.webp" alt="timlacault.dev"></a>
