@@ -60,7 +60,7 @@ I care about the craft: websites with motion, depth and shaders, built to produc
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🎃 **[Midnight Crypt](https://github.com/TLacault/halloween-party)** | A 3D Halloween board game for 2 to 10 players on a big screen: physics dice, a narrator, synthesized sound | `Svelte` `three.js` |
+| 🛷 **[Midnight Sleigh](https://github.com/TLacault/halloween-party)** | A 3D Christmas & Halloween party board game for 2 to 10 players on one big screen: physics dice, a narrator, synthesized sound | `Svelte` `three.js` |
 | 🚋 **[Facili'T](https://tlacault.github.io/keolis/)** | Hackathon for Keolis × TBMouv Lab: helping seniors prepare and follow a tram or bus trip in Bordeaux | `Nuxt` `MapLibre` |
 | 🧠 **[DSA Coach](https://github.com/TLacault/DSA)** | A visual course for technical interviews: C++23 problems with tests, every algorithm animated step by step | `C++` `Nuxt` `GSAP` |
 | 📈 **[Extreme Tracker](https://github.com/TLacault/extreme-tracker)** | A completion tracker for Geometry Dash extreme demons, with live rank sync from the community lists | `Vue` |
