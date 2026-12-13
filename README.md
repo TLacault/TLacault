@@ -8,7 +8,7 @@
   <a href="https://timlacault.dev/resume_tim_lacault.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-16161a?style=for-the-badge&logo=readdotcv&logoColor=d9a2ff" alt="Résumé"></a>
 </p>
 
-<img src="img/h-about.webp" alt="01 About" width="100%">
+## About me
 
 I'm a software engineering student at **Enseirb-Matmeca** (Bordeaux INP). I've been freelancing since 2023, building websites for local businesses, and I founded **Mobilit'Eirb**, which measures the carbon footprint of student travel.
 
@@ -23,7 +23,7 @@ I care about the craft: websites with motion, depth and shaders, built to produc
   <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,svelte,threejs,tailwind,nodejs,express,postgres,supabase,prisma,docker,cpp,c,python,linux,arch,git,neovim&perline=10" alt="TypeScript, Vue, Nuxt, React, Svelte, three.js, Tailwind, Node.js, Express, PostgreSQL, Supabase, Prisma, Docker, C++, C, Python, Linux, Arch, Git, Neovim">
 </p>
 
-<img src="img/h-work.webp" alt="02 Featured work" width="100%">
+## Featured work
 
 <table>
   <tr>
@@ -56,7 +56,7 @@ I care about the craft: websites with motion, depth and shaders, built to produc
   </tr>
 </table>
 
-**More things I've built**
+### More things I've built
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -66,13 +66,13 @@ I care about the craft: websites with motion, depth and shaders, built to produc
 | 📈 **[Extreme Tracker](https://github.com/TLacault/extreme-tracker)** | A completion tracker for Geometry Dash extreme demons, with live rank sync from the community lists | `Vue` |
 | 🎸 **[Gaël Lacault](https://gael-lacault.vercel.app)** | A two-sided portfolio: an 80s rock festival on one side and Jeet Kune Do on the other, split by a seam that follows the pointer | `Nuxt` `GSAP` |
 
-<img src="img/h-freelance.webp" alt="03 Freelance" width="100%">
+## Freelance
 
 <a href="https://timlacault.dev/freelance"><img src="img/clients.webp" alt="25 sites for local businesses around Bordeaux" width="100%"></a>
 
 Every site live, with its own look and its own motion: browse them all on **[timlacault.dev/freelance](https://timlacault.dev/freelance)**.
 
-<img src="img/h-contact.webp" alt="04 Get in touch" width="100%">
+## Get in touch
 
 Need a website, an intern, or someone who cares about the details? **[Work with me →](https://timlacault.dev/contact)**
 
