@@ -1,68 +1,79 @@
-<h3 align="center"> Hi, I'm Tim 👋🏻<h3>
+<a href="https://timlacault.dev"><img src="img/banner.webp" alt="Tim Lacault, software engineer in Bordeaux. I build websites that feel alive." width="100%"></a>
 
-<div align="center">
-    <a href="https://timlacault.dev">
-        <img src="https://img.shields.io/badge/WEBSITE-0078D4.svg?style=for-the-badge&logo=microsoftonedrive&logoColor=ECEFF4&color=3B4252&labelColor=3B4252">
-    </a>
-    <a href="https://www.linkedin.com/in/tim-lacault/?locale=en_US">
-        <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=ECEFF4&color=3B4252&labelColor=3B4252">
-    </a>
-    <a href="mailto:contact@timlacault.dev?">
-        <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=mail.ru&logoColor=ECEFF4&color=3B4252&labelColor=3B4252">
-    </a>
-    <a href="https://github.com/TLacault">
-        <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=ECEFF4&color=3B4252&labelColor=3B4252">
-    </a>
-</div>
-<br>
-<picture> <img align="center" src="https://github.com/TLacault/TLacault/blob/main/img/banner.png?raw=true"></picture>
+<p align="center">
+  <a href="https://timlacault.dev"><img src="https://img.shields.io/badge/timlacault.dev-16161a?style=for-the-badge&logo=googlechrome&logoColor=ada2ff" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/tim-lacault/"><img src="https://img.shields.io/badge/LinkedIn-16161a?style=for-the-badge&logo=linkedin&logoColor=ff9a8a" alt="LinkedIn"></a>
+  <a href="mailto:lacault.tim@gmail.com"><img src="https://img.shields.io/badge/Email-16161a?style=for-the-badge&logo=gmail&logoColor=c9f26b" alt="Email"></a>
+  <a href="https://leetcode.com/TLacault/"><img src="https://img.shields.io/badge/LeetCode-16161a?style=for-the-badge&logo=leetcode&logoColor=ffd17b" alt="LeetCode"></a>
+  <a href="https://timlacault.dev/resume_tim_lacault.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-16161a?style=for-the-badge&logo=readdotcv&logoColor=d9a2ff" alt="Résumé"></a>
+</p>
 
-<!-- [![Website](https://img.shields.io/badge/WEBSITE-0078D4.svg?style=for-the-badge&logo=microsoftonedrive&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://timlacault.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.linkedin.com/in/tim-lacault/?locale=en_US) [![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=mail.ru&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](mailto:contact@timlacault.dev?) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault) -->
+<img src="img/h-about.webp" alt="01 About" width="100%">
 
+I'm a software engineering student at **Enseirb-Matmeca** (Bordeaux INP). I've been freelancing since 2023, building websites for local businesses, and I founded **Mobilit'Eirb**, which measures the carbon footprint of student travel.
 
-## About me 👨‍💻
-<picture> <img align="right" src="https://github.com/TLacault/TLacault/blob/main/img/working.gif?raw=true" width = 200px></picture>
+I care about the craft: websites with motion, depth and shaders, built to production standard. My own site is a desktop of glass windows over a live WebGL wallpaper. I love building beautiful, overkill tools for very niche problems, and I'd like to contribute more to open source.
 
-I'm a passionate **Computer Science student** with a solid 7-year programming background.
-Been doing Web Freelance for 3 years, deliverd +10 projects.
-I'm also interested in contributing to open-source :)
+**Open to work**
+- 🎓 **4th-year internship**: 3 to 4 months, June to September 2027
+- 🚀 **End-of-studies internship**: 5 to 6 months, February to September 2028
+- 🛠️ **Freelance**: websites, apps and more, taking new projects
 
-I love to create beautiful and overkilled tools to solve really niche problems.
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,svelte,threejs,tailwind,nodejs,express,postgres,supabase,prisma,docker,cpp,c,python,linux,arch,git,neovim&perline=10" alt="TypeScript, Vue, Nuxt, React, Svelte, three.js, Tailwind, Node.js, Express, PostgreSQL, Supabase, Prisma, Docker, C++, C, Python, Linux, Arch, Git, Neovim">
+</p>
 
-<!-- * **Object-Oriented Programming** [C++, Java, Python]<br>
-class & object, inheritance, polymorphism, encapsulation, constructor & destructor, overload & override, acces modifiers, interface, abstract class
-* **Data Structures** [C, Python, OCaml]<br>
-array, linked list (single, double, circular), stack, queue, hash-map, trees (binary, planar, bst, avl, red-black, 1-2, ...), heap, set, map, graph (learning)
-* **Algorithms** [C, OCaml]<br>
-sort & search, tree traversals (depth, breadth), string match, compression (Huffman)
-* **Shell Programming** [Bash]<br>
-[DotFile Manager](https://github.com/TLacault/dotfile-manager), [CMake Tools](https://github.com/TLacault/make-tools)
-* **Network Programming** [Python]<br>
-TCP-IP ([multi-client IRC chat](https://github.com/TLacault/IRC-Cord)), MQTT (internship) -->
+<img src="img/h-work.webp" alt="02 Featured work" width="100%">
 
-Checkout my **[Portfolio](https://timlacault.dev/)** to see some **projects** I've worked on and learn about my freelance business.<br>
-You can also find my **studies** and **work experience** on **[LinkedIn](https://www.linkedin.com/in/tim-lacault/?locale=en_US)**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://badminton-records.vercel.app"><img src="img/card-badminton-records.webp" alt="Badminton Records"></a>
+      <p>A match archive for my badminton club: every rally tagged, a live scoreboard drawn over YouTube, and highlight reels cut by ffmpeg.</p>
+      <p><code>Nuxt 4</code> <code>Supabase</code> <code>Tailwind</code> <code>ffmpeg</code></p>
+      <a href="https://badminton-records.vercel.app">Live</a> · <a href="https://github.com/TLacault/badminton-records">Code</a> · <a href="https://www.youtube.com/watch?v=sbGkDmcfCKE">Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mobilit.eirb.fr"><img src="img/card-mobiliteirb.webp" alt="Mobilit'Eirb"></a>
+      <p>My startup: the carbon footprint of every leg of a student's trip abroad. I led a team of five and set up the architecture, Docker and the CI/CD.</p>
+      <p><code>Nuxt</code> <code>Express</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <a href="https://mobilit.eirb.fr">Live</a> · <a href="https://github.com/TLacault/mobiliteirb">Code</a> · <a href="https://www.youtube.com/watch?v=1fIJ63elEfI">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/TLacault/vitre"><img src="img/card-vitre.webp" alt="Vitre"></a>
+      <p>A new tab made of frosted glass, over ASCII animals, your own pictures or a living gradient. No feed, no account. Chrome, Brave, Firefox.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>WebGL</code> <code>Manifest V3</code></p>
+      <a href="https://github.com/TLacault/vitre">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://timlacault.dev"><img src="img/card-timlacault-dev.webp" alt="timlacault.dev"></a>
+      <p>My portfolio as a desktop: four workspaces, glass windows, shader fields and a 3D logo that assembles itself as you switch between them.</p>
+      <p><code>Nuxt 4</code> <code>three.js</code> <code>GLSL</code> <code>GSAP</code></p>
+      <a href="https://timlacault.dev">Live</a> · <a href="https://github.com/TLacault/timlacault.dev">Code</a>
+    </td>
+  </tr>
+</table>
 
-## Technologies & Tools 🔮
+**More things I've built**
 
-<!-- * **Programming Languages** -->
+| Project | What it is | Stack |
+|---|---|---|
+| 🎃 **[Midnight Crypt](https://github.com/TLacault/halloween-party)** | A 3D Halloween board game for 2 to 10 players on a big screen: physics dice, a narrator, synthesized sound | `Svelte` `three.js` |
+| 🚋 **[Facili'T](https://tlacault.github.io/keolis/)** | Hackathon for Keolis × TBMouv Lab: helping seniors prepare and follow a tram or bus trip in Bordeaux | `Nuxt` `MapLibre` |
+| 🧠 **[DSA Coach](https://github.com/TLacault/DSA)** | A visual course for technical interviews: C++23 problems with tests, every algorithm animated step by step | `C++` `Nuxt` `GSAP` |
+| 📈 **[Extreme Tracker](https://github.com/TLacault/extreme-tracker)** | A completion tracker for Geometry Dash extreme demons, with live rank sync from the community lists | `Vue` |
+| 🎸 **[Gaël Lacault](https://gael-lacault.vercel.app)** | A two-sided portfolio: an 80s rock festival on one side and Jeet Kune Do on the other, split by a seam that follows the pointer | `Nuxt` `GSAP` |
 
-[![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault/dotfile-manager) [![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault/c) [![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault/cpp) [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault/python) [![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.java.com/) ![Y86 Assembly](https://img.shields.io/badge/Y86%20ASM-%23808080.svg?style=for-the-badge&color=3B4252&labelColor=3B4252) [![OCaml](https://img.shields.io/badge/OCaml-%23EC6813.svg?style=for-the-badge&color=3B4252&labelColor=3B4252)](https://ocaml.org/)
+<img src="img/h-freelance.webp" alt="03 Freelance" width="100%">
 
-<!-- * **Web Technologies** -->
+<a href="https://timlacault.dev/freelance"><img src="img/clients.webp" alt="25 sites for local businesses around Bordeaux" width="100%"></a>
 
-[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![Sass](https://img.shields.io/badge/Sass-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://sass-lang.com/) [![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.markdownguide.org/)
+Every site live, with its own look and its own motion: browse them all on **[timlacault.dev/freelance](https://timlacault.dev/freelance)**.
 
-<!-- * **Developement Environements** -->
+<img src="img/h-contact.webp" alt="04 Get in touch" width="100%">
 
-[![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://code.visualstudio.com/) [![Emacs](https://img.shields.io/badge/Emacs-%237F5AB6.svg?&style=for-the-badge&logo=gnu-emacs&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.gnu.org/software/emacs/) [![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://neovim.io/) [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.jetbrains.com/idea/) [![CLion](https://img.shields.io/badge/CLion-black?style=for-the-badge&logo=clion&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.jetbrains.com/fr-fr/clion/)
+Need a website, an intern, or someone who cares about the details? **[Work with me →](https://timlacault.dev/contact)**
 
-<!-- * **Version Control & Operating Systems** -->
-
-[![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://github.com/TLacault) [![GitLab](https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://gitlab.com/) [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.docker.com/) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=ECEFF4&color=3B4252&labelColor=3B4252)](https://www.linux.org/) [![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=ECEFF4&style=for-the-badge&color=3B4252&labelColor=3B4252)](https://archlinux.org/)
-
-<!-- * [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TLacault&theme=nord&show_icons=true&hide_border=false&layout=compact)](https://github.com/TLacault) -->
-
-## GitHub Stats 📈
-[![streak](https://github-readme-streak-stats.herokuapp.com/?user=tlacault&theme=nord&hide_border=false)](https://github.com/TLacault)<br>
-[![LeetCode Stats](https://leetcard.jacoblin.cool/TLacault?theme=nord&font=Nunito&ext=activity)](https://leetcode.com/TLacault/)
+📫 [lacault.tim@gmail.com](mailto:lacault.tim@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/tim-lacault/) · 📍 Bordeaux, France
